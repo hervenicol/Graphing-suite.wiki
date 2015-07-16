@@ -10,7 +10,7 @@ The key components of a graphing suite are:
 To keep this deployment easy, it will be based on __docker containers__.
 
 ## Collecting data
-coming later…
+* with collectd
 
 ## Storing data
 With InfluxDB
